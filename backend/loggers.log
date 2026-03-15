@@ -1,0 +1,262 @@
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2025-05-30T19:12:27.667Z"}
+{"level":"info","message":"Created region with ID 1","module":"Region","timestamp":"2025-05-30T19:14:46.407Z"}
+{"level":"info","message":"Your account has been activated successfully ✅","module":"Authorization","timestamp":"2025-05-30T19:18:41.409Z"}
+{"level":"info","message":"OTP sent successfully ✅","module":"Authorization","timestamp":"2025-05-30T19:19:18.633Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2025-05-30T19:20:18.107Z"}
+{"level":"info","message":"Subject created successfully!","module":"Subject","timestamp":"2025-05-30T19:22:33.323Z"}
+{"level":"info","message":"Subject created successfully!","module":"Subject","timestamp":"2025-05-30T19:22:46.270Z"}
+{"level":"info","message":"Field created successfully ✅","module":"Field","timestamp":"2025-05-30T19:22:59.253Z"}
+{"level":"info","message":"Field created successfully ✅","module":"Field","timestamp":"2025-05-30T19:23:00.831Z"}
+{"level":"error","message":"Validation error: Address can only contain letters, spaces, and ['.-]","module":"EducationalCenter","timestamp":"2025-05-30T19:24:26.121Z"}
+{"level":"error","message":"Validation error: Address can only contain letters, spaces, and ['.-]","module":"EducationalCenter","timestamp":"2025-05-30T19:24:38.812Z"}
+{"level":"error","message":"Validation error: Address can only contain letters, spaces, and ['.-]","module":"EducationalCenter","timestamp":"2025-05-30T19:24:55.077Z"}
+{"level":"error","message":"Validation error: Address can only contain letters, spaces, and ['.-]","module":"EducationalCenter","timestamp":"2025-05-30T19:24:56.008Z"}
+{"level":"error","message":"Validation error: Address can only contain letters, spaces, and ['.-]","module":"EducationalCenter","timestamp":"2025-05-30T19:24:56.861Z"}
+{"level":"error","message":"Validation error: Address can only contain letters, spaces, and ['.-]","module":"EducationalCenter","timestamp":"2025-05-30T19:25:09.740Z"}
+{"level":"error","message":"Validation error: \"address\" with value \"Main_St - 123\" fails to match the required pattern: /^[a-zA-Z' .-]+$/","module":"EducationalCenter","timestamp":"2025-05-30T19:25:38.567Z"}
+{"level":"error","message":"Validation error: \"address\" with value \"Main St. 123\" fails to match the required pattern: /^[a-zA-Z' .-]+$/","module":"EducationalCenter","timestamp":"2025-05-30T19:25:50.578Z"}
+{"level":"info","message":"New educational center created by user 3: Najot Ta'lim","module":"EducationalCenter","timestamp":"2025-05-30T19:26:37.920Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-07T09:32:30.233Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T09:48:00.339Z"}
+{"level":"error","message":"This account already exists ❗","module":"Authorization","timestamp":"2026-03-07T09:48:30.131Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T09:54:15.207Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T09:54:26.864Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T09:55:07.682Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T09:55:46.623Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T09:55:52.324Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T09:55:59.584Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T09:56:05.706Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T10:59:41.468Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:02:52.187Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:03:00.440Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:03:00.446Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:03:05.125Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:03:05.133Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T11:03:17.377Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:03:20.791Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:03:20.797Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:18:06.279Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:18:06.290Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T11:19:22.588Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T11:19:50.595Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:29:19.019Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:29:19.024Z"}
+{"level":"info","message":"Your account has been activated successfully ✅","module":"Authorization","timestamp":"2026-03-07T11:30:32.103Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T11:30:35.432Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:46:09.980Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:46:18.030Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:46:18.037Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:46:34.138Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:46:34.158Z"}
+{"level":"info","message":"User updated successfully ✅","module":"Authorization","timestamp":"2026-03-07T11:47:01.671Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:49:09.719Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T11:49:09.729Z"}
+{"error":{"name":"SequelizeEagerLoadingError"},"level":"error","message":"Error fetching educational center","module":"EducationalCenter","timestamp":"2026-03-07T11:53:39.804Z"}
+{"level":"info","message":"Like created successfully ✅","module":"Like","timestamp":"2026-03-07T11:53:56.088Z"}
+{"level":"info","message":"Comments!","module":"Authorization","timestamp":"2026-03-07T11:54:15.836Z"}
+{"error":{"name":"SequelizeEagerLoadingError"},"level":"error","message":"Error fetching educational center","module":"EducationalCenter","timestamp":"2026-03-07T11:54:15.840Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T11:54:25.840Z"}
+{"error":{"name":"SequelizeEagerLoadingError"},"level":"error","message":"Error fetching educational center","module":"EducationalCenter","timestamp":"2026-03-07T11:54:27.318Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T12:02:43.750Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T12:02:54.023Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-07T12:03:04.475Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-07T12:04:04.185Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-07T12:04:04.193Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-07T12:04:04.194Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-07T12:04:04.200Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T12:04:19.393Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T12:04:19.409Z"}
+{"error":{"name":"SequelizeEagerLoadingError"},"level":"error","message":"Error fetching educational center","module":"EducationalCenter","timestamp":"2026-03-07T12:04:20.776Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T12:14:04.842Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T12:14:04.862Z"}
+{"error":{"name":"SequelizeEagerLoadingError"},"level":"error","message":"Error fetching educational center","module":"EducationalCenter","timestamp":"2026-03-07T12:14:06.947Z"}
+{"level":"error","message":"Registration error: Unknown column 'status' in 'field list'","module":"Reception","timestamp":"2026-03-07T12:14:11.940Z"}
+{"level":"error","message":"Registration error: Unknown column 'status' in 'field list'","module":"Reception","timestamp":"2026-03-07T12:14:20.484Z"}
+{"error":{"name":"SequelizeEagerLoadingError"},"level":"error","message":"Error fetching educational center","module":"EducationalCenter","timestamp":"2026-03-07T12:14:35.732Z"}
+{"level":"info","message":"Comments!","module":"Authorization","timestamp":"2026-03-07T12:14:53.057Z"}
+{"error":{"name":"SequelizeEagerLoadingError"},"level":"error","message":"Error fetching educational center","module":"EducationalCenter","timestamp":"2026-03-07T12:14:53.063Z"}
+{"error":{"name":"SequelizeEagerLoadingError"},"level":"error","message":"Error fetching educational center","module":"EducationalCenter","timestamp":"2026-03-07T12:14:55.386Z"}
+{"error":{"name":"SequelizeEagerLoadingError"},"level":"error","message":"Error fetching educational center","module":"EducationalCenter","timestamp":"2026-03-07T12:14:56.379Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-07T12:15:02.822Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-07T12:15:02.827Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-07T12:15:02.838Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-07T12:15:02.841Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-07T12:15:23.731Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-07T12:15:23.735Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-07T12:15:23.741Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-07T12:15:23.745Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T12:15:29.390Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T12:15:29.399Z"}
+{"error":{"name":"SequelizeEagerLoadingError"},"level":"error","message":"Error fetching educational center","module":"EducationalCenter","timestamp":"2026-03-07T12:15:30.656Z"}
+{"level":"error","message":"Registration error: Unknown column 'status' in 'field list'","module":"Reception","timestamp":"2026-03-07T12:15:36.441Z"}
+{"level":"info","message":"User 9 registered to branch 11","module":"Reception","timestamp":"2026-03-07T12:15:44.732Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-07T12:15:44.831Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-07T12:15:44.837Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-07T12:15:52.081Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-07T12:15:52.090Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-07T12:16:00.390Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-07T12:16:00.397Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T12:16:05.276Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T12:16:05.291Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-07T16:57:36.376Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-07T16:57:36.383Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-07T16:57:36.389Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-07T16:57:36.391Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T16:57:53.099Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T16:57:53.105Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-07T16:57:53.108Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T16:57:53.115Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T16:58:06.003Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T16:58:06.012Z"}
+{"level":"info","message":"User 9 registered to branch 2","module":"Reception","timestamp":"2026-03-07T16:58:34.367Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-07T16:58:34.417Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-07T16:58:34.424Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T16:58:43.293Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-07T16:58:43.297Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:32:00.840Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:32:00.859Z"}
+{"level":"info","message":"User 9 registered to branch 8","module":"Reception","timestamp":"2026-03-08T14:32:16.574Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-08T14:32:16.765Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-08T14:32:16.773Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-08T14:34:49.284Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:36:19.179Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:36:19.190Z"}
+{"level":"error","message":"Error fetching courses: Subject is not defined","module":"Reception","timestamp":"2026-03-08T14:42:46.068Z"}
+{"level":"error","message":"Error fetching courses: Subject is not defined","module":"Reception","timestamp":"2026-03-08T14:42:46.073Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:42:48.941Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:42:48.957Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:43:01.722Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:43:01.725Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:43:01.734Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:43:01.737Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-08T14:43:08.548Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-08T14:43:08.551Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-08T14:43:08.556Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-08T14:43:08.557Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:43:18.353Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:43:18.355Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:43:18.361Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:43:18.362Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:50:55.804Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:50:55.807Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:50:55.817Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:50:55.818Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:51:00.980Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:51:00.990Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-08T14:51:06.173Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-08T14:51:06.180Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-08T14:51:11.778Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-08T14:51:11.785Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:51:54.933Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:51:54.942Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:57:22.409Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:57:29.867Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:57:29.870Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:57:29.875Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:57:29.876Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:57:32.513Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:57:32.514Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:57:39.620Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-08T14:57:39.627Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-08T14:57:43.599Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-08T14:57:43.604Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-08T14:57:56.516Z"}
+{"level":"info","message":"Fetched courses for user 9","module":"Reception","timestamp":"2026-03-08T14:57:56.520Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:58:00.952Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:58:00.956Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:58:20.671Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-08T14:58:20.677Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:08:30.316Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:08:30.323Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-15T13:09:23.021Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:10:25.847Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:10:25.854Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-15T13:12:44.494Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:13:33.365Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:13:33.371Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-15T13:13:43.295Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-15T13:13:43.311Z"}
+{"level":"info","message":"Resource category retrieved successfully ✅","module":"ResourceCategory","timestamp":"2026-03-15T13:13:43.317Z"}
+{"level":"info","message":"Fetched all resources successfully!","module":"Resource","timestamp":"2026-03-15T13:13:43.322Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:15:47.263Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:15:47.291Z"}
+{"level":"info","message":"Your account has been activated successfully ✅","module":"Authorization","timestamp":"2026-03-15T13:17:27.234Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-15T13:17:28.935Z"}
+{"level":"error","message":"Invalid password ❗","module":"Authorization","timestamp":"2026-03-15T13:24:52.681Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:26:08.842Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:26:08.863Z"}
+{"level":"info","message":"Like created successfully ✅","module":"Like","timestamp":"2026-03-15T13:27:29.504Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:27:33.358Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:27:33.371Z"}
+{"level":"info","message":"Like created successfully ✅","module":"Like","timestamp":"2026-03-15T13:27:37.405Z"}
+{"level":"info","message":"Comments!","module":"Authorization","timestamp":"2026-03-15T13:27:58.242Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:28:03.059Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:28:03.068Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:28:14.350Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:28:14.357Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:28:21.894Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:28:21.900Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:28:21.908Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:28:21.909Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:39:24.105Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:39:24.119Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:48:43.218Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:48:43.226Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:48:50.346Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:48:50.351Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:48:50.361Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:48:50.362Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:50:11.051Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:50:11.054Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:50:23.933Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:50:23.935Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:51:26.679Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:51:26.681Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:51:29.176Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:51:29.177Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:51:32.671Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:51:32.680Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:51:38.334Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:51:38.341Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:51:38.349Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:51:38.351Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:51:42.084Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:51:42.085Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:51:42.349Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:51:42.350Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:51:43.107Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:51:43.108Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T13:51:43.304Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:51:43.305Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:52:58.147Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:52:58.160Z"}
+{"level":"info","message":"User 11 registered to branch 12","module":"Reception","timestamp":"2026-03-15T13:55:06.500Z"}
+{"level":"info","message":"Fetched courses for user 11","module":"Reception","timestamp":"2026-03-15T13:55:06.731Z"}
+{"level":"info","message":"Fetched courses for user 11","module":"Reception","timestamp":"2026-03-15T13:55:06.737Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:55:09.999Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T13:55:10.011Z"}
+{"level":"info","message":"Fetched courses for user 11","module":"Reception","timestamp":"2026-03-15T13:55:14.677Z"}
+{"level":"info","message":"Fetched courses for user 11","module":"Reception","timestamp":"2026-03-15T13:55:14.683Z"}
+{"level":"info","message":"Fetched courses for user 11","module":"Reception","timestamp":"2026-03-15T14:02:27.736Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T14:04:13.026Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T14:04:13.042Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T14:04:42.012Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T14:04:42.017Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T14:04:49.318Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T14:04:49.322Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T14:04:49.335Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T14:04:49.336Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T14:04:56.031Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T14:04:56.035Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T14:05:05.435Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T14:05:05.442Z"}
+{"level":"info","message":"Fetched all regions.","module":"Region","timestamp":"2026-03-15T14:05:05.447Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T14:05:05.452Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T14:05:14.217Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T14:05:14.223Z"}
+{"level":"info","message":"Fetched courses for user 11","module":"Reception","timestamp":"2026-03-15T14:05:21.983Z"}
+{"level":"info","message":"Fetched courses for user 11","module":"Reception","timestamp":"2026-03-15T14:05:21.987Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T14:05:24.141Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T14:05:24.148Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T14:05:26.014Z"}
+{"level":"info","message":"Likes retrieved successfully","module":"Like","timestamp":"2026-03-15T14:05:26.019Z"}
